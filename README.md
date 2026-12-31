@@ -1,2 +1,47 @@
-# .github
-Main README for information regarding the organization.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/palmorchard/.github/main/profile/images/banner.png" alt="Palm Orchard. Growth in the palm of your hand." width="100%">
+</p>
+
+An orchard is a place where good things are grown. Ours fits in your hand. We make free, simple apps that help you watch prices, plan your budget and tend to what you have, so it can grow tall and bear fruit.
+
+## In the orchard
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <br>
+      <img src="https://raw.githubusercontent.com/palmorchard/.github/main/profile/images/castar.png" alt="Castar icon: binoculars with a rising price line" width="112">
+      <h3>Castar</h3>
+      <p><strong>See where prices are at, all in one place.</strong></p>
+      <p>Crypto, stocks, indices, metals, commodities and bond yields sit together in a single list, with charts and news when you want a closer look.</p>
+      <p><sub>Coming soon, Android first</sub></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <br>
+      <img src="https://raw.githubusercontent.com/palmorchard/.github/main/profile/images/truebasket.png" alt="TrueBasket icon: a woven basket holding gold coins" width="112">
+      <h3>TrueBasket</h3>
+      <p><strong>Find out if your budget will still work a year from now.</strong></p>
+      <p>It plans for rising prices in each kind of spending, from rent to groceries, and points out the easiest places to save.</p>
+      <p><sub>Coming soon, Android first</sub></p>
+    </td>
+  </tr>
+</table>
+
+## How we grow things
+
+- **Free.** No ads and nothing to buy inside the apps.
+- **Private.** No accounts and no tracking. Your watchlist and your budget are never sent to us.
+- **Simple.** Each app does one job and explains itself in plain words.
+
+## What's coming next
+
+Both apps are still being tested, so there is nothing to download today. This is what we're working toward:
+
+- [ ] First public release of Castar
+- [ ] First public release of TrueBasket
+- [ ] A Palm Orchard website with downloads and news
+- [ ] A way to help water the orchard, for anyone who wants to donate
+
+Follow this page to see the first harvest.
+
+<p align="center"><sub>Our apps are for information and planning. They are not financial advice.</sub></p>
