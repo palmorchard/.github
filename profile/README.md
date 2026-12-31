@@ -13,7 +13,7 @@ An orchard is a place where good things are grown. Ours fits in your hand. We ma
       <img src="https://raw.githubusercontent.com/palmorchard/.github/main/profile/images/castar.png" alt="Castar icon: binoculars with a rising price line" width="112">
       <h3>Castar</h3>
       <p><strong>See where prices are at, all in one place.</strong></p>
-      <p>Crypto, stocks, indices, metals, commodities and bond yields sit together in a single list, with charts and news when you want a closer look.</p>
+      <p>Crypto, stocks, indices, metals, commodities, and bond yields in one list, with charts and news when you want a closer look.</p>
       <p><sub>Coming soon, Android first</sub></p>
     </td>
     <td width="50%" valign="top" align="center">
