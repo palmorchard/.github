@@ -21,7 +21,7 @@ An orchard is a place where good things are grown. Ours fits in your hand. We ma
       <img src="https://raw.githubusercontent.com/palmorchard/.github/main/profile/images/truebasket.png" alt="TrueBasket icon: a woven basket holding gold coins" width="112">
       <h3>TrueBasket</h3>
       <p><strong>Find out if your budget will still work a year from now.</strong></p>
-      <p>It plans for rising prices in each kind of spending, from rent to groceries, and points out the easiest places to save.</p>
+      <p>It plans for rising prices in each kind of spending, from rent to groceries, and shows the easiest places to save.</p>
       <p><sub>Coming soon, Android first</sub></p>
     </td>
   </tr>
