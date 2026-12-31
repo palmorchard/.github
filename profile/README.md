@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/palmorchard/.github/main/profile/images/banner.png" alt="Palm Orchard. Growth in the palm of your hand." width="100%">
 </p>
 
-An orchard is a place where good things are grown. Ours fits in your hand. We make free, simple apps that help you watch prices, plan your budget and tend to what you have, so it can grow tall and bear fruit.
+An orchard is a place where good things are grown. Ours fits in your hand. We make free, simple apps that help you watch prices, plan your budget, and tend to what you have, so it can grow tall and bear fruit.
 
 ## In the orchard
 
