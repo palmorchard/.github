@@ -1,8 +1,10 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/palmorchard/.github/main/profile/images/banner.png" alt="Palm Orchard. Growth in the palm of your hand." width="100%">
+  <a href="https://palmorchard.github.io/"><img src="https://raw.githubusercontent.com/palmorchard/.github/main/profile/images/banner.png" alt="Palm Orchard. Growth in the palm of your hand." width="100%"></a>
 </p>
 
 An orchard is a place where good things are grown. Ours fits in your hand. We make free, simple apps that help you watch prices, plan your budget, and tend to what you have, so it can grow tall and bear fruit.
+
+**[Visit our website: palmorchard.github.io](https://palmorchard.github.io/)**
 
 ## In the orchard
 
@@ -37,9 +39,9 @@ An orchard is a place where good things are grown. Ours fits in your hand. We ma
 
 Both apps are still being tested, so there is nothing to download today. This is what we're working toward:
 
+- [x] [A Palm Orchard website](https://palmorchard.github.io/)
 - [ ] First public release of Castar
 - [ ] First public release of TrueBasket
-- [ ] A Palm Orchard website with downloads and news
 - [ ] A way to help water the orchard, for anyone who wants to donate
 
 Follow this page to see the first harvest.
